@@ -1,0 +1,7 @@
+# CMT_Nexus reference corpus: af
+# One phrase per line. Load at runtime via LanguageEngine::loadLexicons("data/lexicons").
+# This seed file ships with the engine; replace/extend with real corpus data.
+Afrikaans words
+hallo
+dankie
+asseblief

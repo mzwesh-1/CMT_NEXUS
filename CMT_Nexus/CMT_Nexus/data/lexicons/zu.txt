@@ -1,0 +1,9 @@
+# CMT_Nexus reference corpus: zu
+# One phrase per line. Load at runtime via LanguageEngine::loadLexicons("data/lexicons").
+# This seed file ships with the engine; replace/extend with real corpus data.
+Zulu words
+sawubona
+ngiyabonga
+yebo
+yakha
+umsebenzi

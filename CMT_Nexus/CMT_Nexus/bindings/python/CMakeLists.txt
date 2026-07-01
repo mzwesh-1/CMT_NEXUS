@@ -1,0 +1,2 @@
+pybind11_add_module(cmt_core cmt_core_bindings.cpp)
+target_link_libraries(cmt_core PRIVATE cmt_nexus)
